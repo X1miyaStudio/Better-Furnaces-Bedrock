@@ -8,6 +8,6 @@
       "blast_furnace"
     ],
     "input": "minecraft:clay",
-    "output": "minecraft:terracotta"
+    "output": "minecraft:hardened_clay"
   }
 }

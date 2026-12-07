@@ -8,7 +8,7 @@
       "furnace",
       "blast_furnace"
     ],
-    "input": "minecraft:chain",
+    "input": "minecraft:iron_chain",
     "output": "minecraft:iron_nugget"
   }
 }
